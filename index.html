@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Dynamic Shopping Cart</title>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <h1>Dynamic Shopping Cart</h1>
+    <div id="product-container">
+      <form id="product-form">
+        <label for="product-name">Product Name</label>
+        <input type="text" id="product-name" placeholder="Carrot" required />
+        <br />
+        <label for="product-price">Product Price</label>
+        <input
+          type="number"
+          min="0"
+          step="0.01"
+          id="product-price"
+          placeholder="2.00"
+          required
+        />
+        <br />
+        <label for="product-quantity">Product Quantity</label>
+        <input
+          type="number"
+          min="0"
+          step=".01"
+          id="product-quantity"
+          placeholder="1"
+          required
+        />
+        <br />
+        <button type="submit" id="add-product">Add Product</button>
+      </form>
+    </div>
+    <table>
+      <thead>
+        <tr>
+          <th>Product Name</th>
+          <th>Product Price</th>
+          <th>Product Quantity</th>
+        </tr>
+      </thead>
+      <tbody id="cart">
+        <tr data-id="" class="product-row" style="display: none">
+          <td class="product-row-name"></td>
+          <td class="product-row-price"></td>
+          <td class="product-row-quantity"></td>
+          <td class="product-remove" style="display: none"><button>x</button></td>
+        </tr>
+      </tbody>
+      <tbody></tbody>
+    </table>
+    <h3>Total: $<span id="total-price">0</span></h3>
+  </body>
+</html>
